@@ -13,7 +13,7 @@ Python Features, Applications, Installation, Python version, Data types, Operato
 ![](https://github.com/rupadoppalapudi/Python_DeepLearning-2021Spring/blob/main/Python_ICP1/Documentation/Output_1.png)
 
 ### 2. Write a python program for the following:
-    –Input the string “Python” as a list of characters from console, delete at least 2 characters, reverse the resultant           string and print it.
+    –Input the string “Python” as a list of characters from console, delete at least 2 characters, reverse the resultant string and print it.
 Sample input:
 •python
 •Sample output:
@@ -25,7 +25,11 @@ Sample input:
 
 ### Take two numbers from user and perform arithmetic operations on them.
 
+The code to perform arithmetic operations is as shown below,
+
 ![](https://github.com/rupadoppalapudi/Python_DeepLearning-2021Spring/blob/main/Python_ICP1/Documentation/Output_3_1.png)
+
+The output is as follows,
 
 ![](https://github.com/rupadoppalapudi/Python_DeepLearning-2021Spring/blob/main/Python_ICP1/Documentation/Output_3_2.png)
 
