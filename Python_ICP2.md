@@ -6,6 +6,9 @@ a.	Working with for loops
 b.	Working with Tuples, Lists, Functions
 c.	Various kinds of Loops: definite and indefinite loops, using files in loops, Nested Loops
 
+### Video Recording:
+https://umkc.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=7d5eed13-9788-4412-9633-acc0001bad21
+
 ### In Class Programming (ICP):
 
 ### Task_1:
