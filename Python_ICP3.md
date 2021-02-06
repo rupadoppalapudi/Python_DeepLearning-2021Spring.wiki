@@ -8,6 +8,7 @@ Classes are one of the important concepts of Python. Everything in Python is an 
 Object Oriented concepts (classes, constructors, inheritance etc.)
 
 ### Video Recording:
+https://umkc.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=61346dd8-7d44-470b-b138-acc700332750
 
 ### In Class Programming (ICP):
 
