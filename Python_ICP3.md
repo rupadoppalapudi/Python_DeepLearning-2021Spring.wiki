@@ -22,8 +22,14 @@ Object Oriented concepts (classes, constructors, inheritance etc.)
 ### Source code:
 The source code is as mentioned below,
 
+![](https://github.com/rupadoppalapudi/Python_DeepLearning-2021Spring/blob/main/Python_ICP3/Documentation/1_1_code.png)
+
+![](https://github.com/rupadoppalapudi/Python_DeepLearning-2021Spring/blob/main/Python_ICP3/Documentation/1_2_code.png)
+
 ### Output:
 The output is as follows,
+
+![](https://github.com/rupadoppalapudi/Python_DeepLearning-2021Spring/blob/main/Python_ICP3/Documentation/1_output.png)
 
 ### Task_2:
 ### 2. Web scraping
@@ -38,8 +44,14 @@ https://en.wikipedia.org/wiki/Deep_learning
 ### Source code:
 The source code is as mentioned below,
 
+![](https://github.com/rupadoppalapudi/Python_DeepLearning-2021Spring/blob/main/Python_ICP3/Documentation/2_code.png)
+
 ### Output:
 The output is as follows,
+
+![](https://github.com/rupadoppalapudi/Python_DeepLearning-2021Spring/blob/main/Python_ICP3/Documentation/2_1_output.png)
+
+![](https://github.com/rupadoppalapudi/Python_DeepLearning-2021Spring/blob/main/Python_ICP3/Documentation/2_2_output.png)
 
 ### Task_3:
 ### 3. Numpy
@@ -51,5 +63,9 @@ Then replace the max in each row by 0 (axis=1)
 ### Source code:
 The source code is as mentioned below,
 
+![](https://github.com/rupadoppalapudi/Python_DeepLearning-2021Spring/blob/main/Python_ICP3/Documentation/3_code.png)
+
 ### Output:
 The output is as follows,
+
+![](https://github.com/rupadoppalapudi/Python_DeepLearning-2021Spring/blob/main/Python_ICP3/Documentation/3_output.png)
