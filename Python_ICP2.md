@@ -1,5 +1,5 @@
 ## Name: Rupa Sri Doppalapudi
-## Python_Lesson1: Loops, List, Tuples, Functions in python
+## Python_Lesson2: Loops, List, Tuples, Functions in python
 ### Lesson Overview:
 In this lesson all kinds of controls in python will be reviewed.
 a.	Working with for loops
