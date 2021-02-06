@@ -1,0 +1,55 @@
+## Name: Rupa Sri Doppalapudi
+## Python_Lesson3: Object Oriented Python
+### Lesson Overview:
+In this lesson, we will review Object Oriented Python and NumPy package.
+Classes are one of the important concepts of Python. Everything in Python is an Object. Classes enable us to encapsulate data, restrict the scope of data members and functions. 
+
+### Programming elements:
+Object Oriented concepts (classes, constructors, inheritance etc.)
+
+### Video Recording:
+
+### In Class Programming (ICP):
+
+### Task_1:
+### 1. Create a class Employee and then do the following
+•	Create a data member to count the number of Employees
+•	Create a constructor to initialize name, family, salary, department
+•	Create a function to average salary
+•	Create a Fulltime Employee class and it should inherit the properties of Employee class
+•	Create the instances of Fulltime Employee class and Employee class and call their member functions.
+
+### Source code:
+The source code is as mentioned below,
+
+### Output:
+The output is as follows,
+
+### Task_2:
+### 2. Web scraping
+Write a simple program that parse a Wiki page 
+mentioned below and follow the instructions:
+https://en.wikipedia.org/wiki/Deep_learning
+•	Print out the title of the page
+•	Find all the links in the page (‘a’ tag)
+•	Iterate over each tag(above) then return the link using attribute "href" using get
+•	Save all the links in the file
+
+### Source code:
+The source code is as mentioned below,
+
+### Output:
+The output is as follows,
+
+### Task_3:
+### 3. Numpy
+Using NumPy create random vector of size 20 having only float in the range 1-20. 
+Then reshape the array to 4 by 5
+Then replace the max in each row by 0 (axis=1)
+(you can NOT implement it via for loop)
+
+### Source code:
+The source code is as mentioned below,
+
+### Output:
+The output is as follows,
