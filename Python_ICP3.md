@@ -47,9 +47,11 @@ The source code is as mentioned below,
 ![](https://github.com/rupadoppalapudi/Python_DeepLearning-2021Spring/blob/main/Python_ICP3/Documentation/2_code.png)
 
 ### Output:
-The output is as follows,
+The Employee count, total salary of Employees and average salary of Employees are obtained as follows,
 
 ![](https://github.com/rupadoppalapudi/Python_DeepLearning-2021Spring/blob/main/Python_ICP3/Documentation/2_1_output.png)
+
+All the links are saved in the file as shown below,
 
 ![](https://github.com/rupadoppalapudi/Python_DeepLearning-2021Spring/blob/main/Python_ICP3/Documentation/2_2_output.png)
 
