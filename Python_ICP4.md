@@ -64,3 +64,7 @@ Finally the model is evaluated by calculating the accuracy score.
 ### Output:
 
 ![](https://github.com/rupadoppalapudi/Python_DeepLearning-2021Spring/blob/main/Python_ICP4/Documentation/output_3.png)
+
+### Conclusion:
+
+On comparing the accuracy score of both the models, the naïve bayes classifier has higher accuracy compared to SVM. Hence in this scenario NB classifier is a better algorithm than SVM for the given data set.
