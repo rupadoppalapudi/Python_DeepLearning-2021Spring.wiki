@@ -20,7 +20,7 @@ https://umkc.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=37026adc-e1d5-4489-
 
 ### Source code and Output:
 
-First I have imported pandas library and then calculated the correlation between the two columns using the function .corr(). It is observed that the output shows a positive correlation depicting that both the quantities are dependent on each other and change in the same direction. Hence this feature is needed.
+Firstly, imported pandas library and then calculated the correlation between the two columns using the function .corr(). It is observed that the output shows a positive correlation depicting that both the quantities are dependent on each other and change in the same direction. Hence this feature is needed.
 
 ![](https://github.com/rupadoppalapudi/Python_DeepLearning-2021Spring/blob/main/Python_ICP4/Documentation/code_1.png)
 
