@@ -30,9 +30,11 @@ The source code is as mentioned below,
 
 ### Output:
 
-The output is as shown below,
+The output is as follws,
 
 ![](https://github.com/rupadoppalapudi/Python_DeepLearning-2021Spring/blob/main/Python_ICP5/Documentation/1_1output.png)
+
+The outliers data for GaurageArea field is deleted and visualized using scatter plot as shown below,
 
 ![](https://github.com/rupadoppalapudi/Python_DeepLearning-2021Spring/blob/main/Python_ICP5/Documentation/1_2output.png)
 
@@ -45,7 +47,10 @@ Evaluate the model using RMSE and R2 score.
 The source code is as mentioned below,
 
 1. Firstly, imported pandas, numpy and matplotlib libraries and then fetched the data from data.csv file.
-2. 
+2. Next, by considering the numeric functions, the number of null values for the features are found and handled the null values.
+3. For building the multiple linear model, the data is split into train and test data.
+4. The model is trained by using fit method and predicted the test data using the model.
+5. The performance of the model is evaluated in terms of R2 score and RMSE.
 
 ![](https://github.com/rupadoppalapudi/Python_DeepLearning-2021Spring/blob/main/Python_ICP5/Documentation/2_1code.png)
 
@@ -60,8 +65,15 @@ The output is as follows,
 3. Find top 5 most correlated features to the target label(revenue) and then build a model on top of those 5 features. Evaluate the model using RMSE and R2 score and then compare the result with the RMSE and R2 you achieved in question 2
 
 ### Source code:
-calculated the correlation between the two columns using the function .corr().
+
 The source code is as mentioned below,
+
+1. Firstly, imported pandas, numpy and matplotlib libraries and then fetched the data from data.csv file.
+2. Next, by considering the numeric functions, the number of null values for the features are found and handled the null values.
+3. Calculated the correlation between the label 'revenue' and features using the function .corr() and obtained the top 5 and least 5 correlated features with the label revenue.
+4. For building the multiple linear model, the data is split into train and test data.
+5. The model is trained by using fit method and predicted the test data using the model.
+6. The performance of the model is evaluated in terms of R2 score and RMSE.
 
 ![](https://github.com/rupadoppalapudi/Python_DeepLearning-2021Spring/blob/main/Python_ICP5/Documentation/3_1code.png)
 
@@ -71,3 +83,5 @@ The source code is as mentioned below,
 The output is as follows,
 
 ![](https://github.com/rupadoppalapudi/Python_DeepLearning-2021Spring/blob/main/Python_ICP5/Documentation/3_output.png)
+
+By comparing the result with the RMSE and R2 values achieved in question 2, it can be observed that the RMSE and R2 values are improved. Thus the performance of the model is improved by considering only the most correlated features with the revenue.  
