@@ -10,7 +10,7 @@ b.	Multiple Regression
 Linear Regression and Data Analysis
 
 ### Video Recording:
-
+https://umkc.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=642a5c1f-ddbb-4d8a-b11c-acd500ce205d
 
 ### In Class Programming (ICP):
 
