@@ -20,9 +20,12 @@ https://umkc.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=642a5c1f-ddbb-4d8a-
 
 ### Source code:
 The source code is as mentioned below,
+![](https://github.com/rupadoppalapudi/Python_DeepLearning-2021Spring/blob/main/Python_ICP5/Documentation/1_code.png)
 
 ### Output:
 The output is as follows,
+![](https://github.com/rupadoppalapudi/Python_DeepLearning-2021Spring/blob/main/Python_ICP5/Documentation/1_1output.png)
+![](https://github.com/rupadoppalapudi/Python_DeepLearning-2021Spring/blob/main/Python_ICP5/Documentation/1_2output.png)
 
 ### Task_2:
 2. Create Multiple Regression for the “Restaurant Revenue Prediction” dataset.
@@ -30,15 +33,21 @@ Evaluate the model using RMSE and R2 score.
 
 ### Source code:
 The source code is as mentioned below,
+![](https://github.com/rupadoppalapudi/Python_DeepLearning-2021Spring/blob/main/Python_ICP5/Documentation/2_1code.png)
+![](https://github.com/rupadoppalapudi/Python_DeepLearning-2021Spring/blob/main/Python_ICP5/Documentation/2_2code.png)
 
 ### Output:
 The output is as follows,
+![](https://github.com/rupadoppalapudi/Python_DeepLearning-2021Spring/blob/main/Python_ICP5/Documentation/2_output.png)
 
 ### Task_3:
 3. Find top 5 most correlated features to the target label(revenue) and then build a model on top of those 5 features. Evaluate the model using RMSE and R2 score and then compare the result with the RMSE and R2 you achieved in question 2
 
 ### Source code:
 The source code is as mentioned below,
+![](https://github.com/rupadoppalapudi/Python_DeepLearning-2021Spring/blob/main/Python_ICP5/Documentation/3_1code.png)
+![](https://github.com/rupadoppalapudi/Python_DeepLearning-2021Spring/blob/main/Python_ICP5/Documentation/3_2code.png)
 
 ### Output:
 The output is as follows,
+![](https://github.com/rupadoppalapudi/Python_DeepLearning-2021Spring/blob/main/Python_ICP5/Documentation/3_output.png)
