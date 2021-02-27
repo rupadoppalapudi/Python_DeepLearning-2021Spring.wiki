@@ -11,6 +11,7 @@ https://umkc.box.com/s/pgqpapgr12wyuj63sgs3162wztpe3q77
 
 ### Video Recording:
 
+
 ### In Class Programming (ICP):
 
 ### Task_1:
@@ -25,8 +26,14 @@ https://umkc.box.com/s/a9lzu9qoqfkbhjwk5nz9m6dyybhl1wqy  (You can find data desc
 ### Source code:
 The source code is as mentioned below,
 
+![](https://github.com/rupadoppalapudi/Python_DeepLearning-2021Spring/blob/main/Python_ICP6/Documentation/1_1Code.png)
+
+![](https://github.com/rupadoppalapudi/Python_DeepLearning-2021Spring/blob/main/Python_ICP6/Documentation/1_2Code.png)
+
 ### Output:
 The output is as follows,
+
+![](https://github.com/rupadoppalapudi/Python_DeepLearning-2021Spring/blob/main/Python_ICP6/Documentation/1_output.png)
 
 ### Task_2:
 2.	Try feature scaling and then apply KMeans on the scaled features. Did that improve the Silhouette score? If Yes, can you justify why
@@ -34,8 +41,12 @@ The output is as follows,
 ### Source code:
 The source code is as mentioned below,
 
+![](https://github.com/rupadoppalapudi/Python_DeepLearning-2021Spring/blob/main/Python_ICP6/Documentation/2_Code.png)
+
 ### Output:
 The output is as follows,
+
+![](https://github.com/rupadoppalapudi/Python_DeepLearning-2021Spring/blob/main/Python_ICP6/Documentation/2_output.png)
 
 ### Task_3:
 3.	Apply PCA on the same dataset. Apply kMeans algorithm on the PCA result and report your observation if the silhouette score improved or not?
@@ -43,5 +54,9 @@ The output is as follows,
 ### Source code:
 The source code is as mentioned below,
 
+![](https://github.com/rupadoppalapudi/Python_DeepLearning-2021Spring/blob/main/Python_ICP6/Documentation/3_Code.png)
+
 ### Output:
 The output is as follows,
+
+![](https://github.com/rupadoppalapudi/Python_DeepLearning-2021Spring/blob/main/Python_ICP6/Documentation/3_output.png)
