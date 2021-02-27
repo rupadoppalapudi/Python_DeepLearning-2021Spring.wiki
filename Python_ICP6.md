@@ -11,6 +11,7 @@ https://umkc.box.com/s/pgqpapgr12wyuj63sgs3162wztpe3q77
 
 ### Video Recording:
 
+https://umkc.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=a008cc99-f2ce-4c75-a36e-acdc0049b7f1
 
 ### In Class Programming (ICP):
 
@@ -28,7 +29,7 @@ The source code is as mentioned below,
 
 ![](https://github.com/rupadoppalapudi/Python_DeepLearning-2021Spring/blob/main/Python_ICP6/Documentation/1_1Code.png)
 
-![](https://github.com/rupadoppalapudi/Python_DeepLearning-2021Spring/blob/main/Python_ICP6/Documentation/1_2Code.png)
+![](https://github.com/rupadoppalapudi/Python_DeepLearning-2021Spring/blob/main/Python_ICP6/Documentation/1_2code.png)
 
 ### Output:
 The output is as follows,
@@ -41,7 +42,7 @@ The output is as follows,
 ### Source code:
 The source code is as mentioned below,
 
-![](https://github.com/rupadoppalapudi/Python_DeepLearning-2021Spring/blob/main/Python_ICP6/Documentation/2_Code.png)
+![](https://github.com/rupadoppalapudi/Python_DeepLearning-2021Spring/blob/main/Python_ICP6/Documentation/2_code.png)
 
 ### Output:
 The output is as follows,
