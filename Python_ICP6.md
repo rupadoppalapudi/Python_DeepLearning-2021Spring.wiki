@@ -55,7 +55,7 @@ The output is as follows,
 ### Source code:
 The source code is as mentioned below,
 
-![](https://github.com/rupadoppalapudi/Python_DeepLearning-2021Spring/blob/main/Python_ICP6/Documentation/3_Code.png)
+![](https://github.com/rupadoppalapudi/Python_DeepLearning-2021Spring/blob/main/Python_ICP6/Documentation/3_code.png)
 
 ### Output:
 The output is as follows,
