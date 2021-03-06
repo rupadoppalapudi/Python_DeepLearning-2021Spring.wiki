@@ -7,7 +7,7 @@ In this lesson we will focus on text processing like unigram, bigram, trigram, t
 Basic NLP techniques like unigram, bigram, trigram, tokenization, pos tagging, lemmatization, normalization, entity extraction, language model 
 
 ### Video Recording:
-
+https://umkc.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=a3f1f59f-5752-4f60-a24f-ace300584af4
 
 ### In Class Programming (ICP):
 
