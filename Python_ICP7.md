@@ -17,7 +17,7 @@ a.  SVM and see how accuracy changes
 b. Set the tfidf vectorizer parameter to use bigram and see how the accuracy changes TfidfVectorizer(ngram_range=(1,2))
 c. Set tfidf vectorizer argument to use stop_words='english' and see how accuracy changes
 
-### Source code and Output:
+### Source code:
 
 In this task, text processing ( Natural Language Processing ) is done using the Natural Language Tool Kit that provides different modules for different functionalities.
 
@@ -41,7 +41,7 @@ As shown below, we have set the tfidf vectorizer argument to use stop_words='eng
 
 ![](https://github.com/rupadoppalapudi/Python_DeepLearning-2021Spring/blob/main/Python_ICP7/Screenshots/Screenshot%20(442).png)
 
-Output:
+### Output:
 
 The result of the Accuracy scores with MultinomialNB model, TF-IDF with Bigram range and also passing the argument stop_words as "English" to tfidf vectorizer are obtained as follows,
 
@@ -61,7 +61,7 @@ https://en.wikipedia.org/wiki/Google
 •	Trigram
 •	Named Entity Recognition
 
-Source code:
+### Source code:
 The source code is as shown below,
 
 Extracted the text from given web URL using BeautifulSoup and stored the result in a file “input.txt”.
@@ -90,7 +90,7 @@ Performed Trigram and Named Entity Recognition as mentioned below,
 
 ![](https://github.com/rupadoppalapudi/Python_DeepLearning-2021Spring/blob/main/Python_ICP7/Screenshots/Screenshot%20(451).png)
 
-Output:
+### Output:
 
 The output is as follows,
 
