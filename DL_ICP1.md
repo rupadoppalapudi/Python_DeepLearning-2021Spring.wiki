@@ -7,6 +7,7 @@ In this lesson, we are going to have an introduction to Deep Learning programmin
 Keras Basics
 
 ### Video Recording:
+https://umkc.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=d16fa80d-9d21-434c-bde1-acea00308e44
 
 ### In Class Programming (ICP):
 
