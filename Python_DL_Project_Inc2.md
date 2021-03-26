@@ -29,19 +29,46 @@ In this Project, we used Deep Learning to identify the gender and age of a perso
 
 First we are importing CV2 library from OPENCV for gender and age prediction.
 
+![](https://github.com/rupadoppalapudi/Python_DeepLearning-2021Spring/blob/main/Python_DL_Project/Screenshots/code_0.PNG)
+
 We are using DNN Face Detector for face detection. We are using blobfromimage method from deep neural network. Function extract_face is used for face detection.
 
-We are loding the gender, age and face networks into the memory.
+![](https://github.com/rupadoppalapudi/Python_DeepLearning-2021Spring/blob/main/Python_DL_Project/Screenshots/code_1.PNG)
+
+We are loading the gender, age and face networks into the memory.
+
+![](https://github.com/rupadoppalapudi/Python_DeepLearning-2021Spring/blob/main/Python_DL_Project/Screenshots/code_2.PNG)
 
 Here we are passing the detected face through the network. The forward method gives us the probabilities or confidence of both the classes. Finally, gender prediction is done by taking the maximum of the two outputs 
 
+![](https://github.com/rupadoppalapudi/Python_DeepLearning-2021Spring/blob/main/Python_DL_Project/Screenshots/code_3.PNG)
+
 Similarly the forward method here gives us the probabilities or confidence of both the classes. And, age group is predicted by taking the maximum of the two outputs 
+
+![](https://github.com/rupadoppalapudi/Python_DeepLearning-2021Spring/blob/main/Python_DL_Project/Screenshots/code_4.PNG)
 
 We are using cv.putText method to render specified text string in the image
 
+![](https://github.com/rupadoppalapudi/Python_DeepLearning-2021Spring/blob/main/Python_DL_Project/Screenshots/code_5.PNG)
+
 Here we are displaying the output of the network on the input images and using the imshow function the output image with predicted age and gender is shown. 
 
+![](https://github.com/rupadoppalapudi/Python_DeepLearning-2021Spring/blob/main/Python_DL_Project/Screenshots/code_6.PNG)
+
+Output:
+
+We see the below output here where the network is able to predict both Gender and approximate Age of the person in the image.
+
+![](https://github.com/rupadoppalapudi/Python_DeepLearning-2021Spring/blob/main/Python_DL_Project/Screenshots/o1.jpg)
+
+![](https://github.com/rupadoppalapudi/Python_DeepLearning-2021Spring/blob/main/Python_DL_Project/Screenshots/o2.jpg)
+
+![](https://github.com/rupadoppalapudi/Python_DeepLearning-2021Spring/blob/main/Python_DL_Project/Screenshots/o3.jpg)
+
+![](https://github.com/rupadoppalapudi/Python_DeepLearning-2021Spring/blob/main/Python_DL_Project/Screenshots/o4.jpg)
+
 ### Work sharing/Module sharing between teammates:
+
 Source code changes: Vennela, Srinivas, Madhuri, Rupa Sri
 Research about the story: Vennela, Srinivas
 Report: Madhuri, Srinivas 
