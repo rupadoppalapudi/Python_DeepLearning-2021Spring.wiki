@@ -50,8 +50,6 @@ We applied the code by adding embedding layer to the model and observed the loss
 
  It can be observed that the loss value is decreased from 1.06 to 1.01 and accuracy value is dropped from 0.51 to 0.48.
 
-![](https://github.com/rupadoppalapudi/Python_DeepLearning-2021Spring/blob/main/DL_ICP3/Documentation/output_2_1.png)
-
 ![](https://github.com/rupadoppalapudi/Python_DeepLearning-2021Spring/blob/main/DL_ICP3/Documentation/output_2_2.png)
 
 ### Task_3:
@@ -89,8 +87,6 @@ We have plotted the loss and accuracy curves using history object and predicted 
 
 The loss and accuracy plot is as shown below,
 
-![](https://github.com/rupadoppalapudi/Python_DeepLearning-2021Spring/blob/main/DL_ICP3/Documentation/output_1.png)
-
 ![](https://github.com/rupadoppalapudi/Python_DeepLearning-2021Spring/blob/main/DL_ICP3/Documentation/output_1_b1.png)
 
 ![](https://github.com/rupadoppalapudi/Python_DeepLearning-2021Spring/blob/main/DL_ICP3/Documentation/output_1_b2.png)
@@ -110,6 +106,11 @@ The loss and accuracy plot after applying the code on 20_newsgroup data set is a
 ![](https://github.com/rupadoppalapudi/Python_DeepLearning-2021Spring/blob/main/DL_ICP3/Documentation/output_3_2.png)
 
 ![](https://github.com/rupadoppalapudi/Python_DeepLearning-2021Spring/blob/main/DL_ICP3/Documentation/output_3_3.png)
+
+### Conclusion:
+
+Learned about different types of ANNs and Recurrent Neural Network.
+
 
 
 
