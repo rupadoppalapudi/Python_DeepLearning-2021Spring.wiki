@@ -7,7 +7,7 @@ In this lesson, we are going to discuss types of ANNs and Recurrent Neural Netwo
 1. Sentiment Analysis on the imdb dataset
 
 ### Video Recording:
-
+https://umkc.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=6c82e8e7-8043-4414-9c15-ad06004a8ad3
 
 ### In Class Programming (ICP):
 
@@ -25,6 +25,16 @@ The output neurons should be 3 because there are three values in the target colu
 The activation function should be Softmax as it works better for the Multiclass classification rather than Sigmoid.
 
 ### Output:
+
+![](https://github.com/rupadoppalapudi/Python_DeepLearning-2021Spring/blob/main/DL_ICP3/Documentation/code_1_1.png)
+
+![](https://github.com/rupadoppalapudi/Python_DeepLearning-2021Spring/blob/main/DL_ICP3/Documentation/code_1_2.png)
+
+![](https://github.com/rupadoppalapudi/Python_DeepLearning-2021Spring/blob/main/DL_ICP3/Documentation/code_1_3.png)
+
+![](https://github.com/rupadoppalapudi/Python_DeepLearning-2021Spring/blob/main/DL_ICP3/Documentation/code_1_4.png)
+
+![](https://github.com/rupadoppalapudi/Python_DeepLearning-2021Spring/blob/main/DL_ICP3/Documentation/code_1_5.png)
 
 ### Task_2:
 ### 2. Add embedding layer to the model, did you experience any improvement?
@@ -44,25 +54,29 @@ We applied the same process for the News group dataset and calculated the Accura
 
 We have applied the code on the News group dataset and calculated the Accuracy and Loss values.
 
+![](https://github.com/rupadoppalapudi/Python_DeepLearning-2021Spring/blob/main/DL_ICP3/Documentation/code_3_1.png)
+
 ### Output:
+
+![](https://github.com/rupadoppalapudi/Python_DeepLearning-2021Spring/blob/main/DL_ICP3/Documentation/output_3_1.png)
+
+![](https://github.com/rupadoppalapudi/Python_DeepLearning-2021Spring/blob/main/DL_ICP3/Documentation/output_3_2.png)
+
+![](https://github.com/rupadoppalapudi/Python_DeepLearning-2021Spring/blob/main/DL_ICP3/Documentation/output_3_3.png)
 
 ## Bonus question
 
 We have plotted the loss and accuracy using history object
 
-### Task_1:
-### 1. Plot the loss and accuracy using history object
+1. Plot the loss and accuracy using history object
 
-### Source code:
-
-### Output:
-
-### Task_2:
 2. Predict over one sample of data and check what will be the prediction for that
 
-### Source code:
-
 ### Output:
+
+https://github.com/rupadoppalapudi/Python_DeepLearning-2021Spring/blob/main/DL_ICP3/Documentation/code_3_b1.png
+
+https://github.com/rupadoppalapudi/Python_DeepLearning-2021Spring/blob/main/DL_ICP3/Documentation/code_3_b2.png
 
 
 
