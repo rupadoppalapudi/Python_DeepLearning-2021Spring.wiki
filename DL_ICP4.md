@@ -27,6 +27,8 @@ For this task, we have followed the given instructions and implemented the model
 
 ![](https://github.com/rupadoppalapudi/Python_DeepLearning-2021Spring/blob/main/DL_ICP4/Documentation/output_3.png)
 
+![](https://github.com/rupadoppalapudi/Python_DeepLearning-2021Spring/blob/main/DL_ICP4/Documentation/output_4.png)
+
 It can be observed that the accuracy is obtained as 59.23% for the given source code. After adding the layers as per instructions, the accuracy is decreased to 51.86%.
 
 ### Task_2:
@@ -36,16 +38,11 @@ It can be observed that the accuracy is obtained as 59.23% for the given source 
 
 Predicted the first 4 images of the test data for the given model. Then, we printed the actual label for those 4 images to check the prediction.
 
-![](https://github.com/rupadoppalapudi/Python_DeepLearning-2021Spring/blob/main/DL_ICP4/Documentation/output_4.png)
-
 ![](https://github.com/rupadoppalapudi/Python_DeepLearning-2021Spring/blob/main/DL_ICP4/Documentation/output_5.png)
 
 ![](https://github.com/rupadoppalapudi/Python_DeepLearning-2021Spring/blob/main/DL_ICP4/Documentation/output_6.png)
 
 ![](https://github.com/rupadoppalapudi/Python_DeepLearning-2021Spring/blob/main/DL_ICP4/Documentation/output_7.png)
-
-![](https://github.com/rupadoppalapudi/Python_DeepLearning-2021Spring/blob/main/DL_ICP4/Documentation/output_8.png)
-
 
 ### Task_3:
 ### 3. Visualize Loss and Accuracy using the history object
@@ -53,6 +50,8 @@ Predicted the first 4 images of the test data for the given model. Then, we prin
 ### Source code and Output:
 
 We have plotted the loss and accuracy curves using the history object.
+
+![](https://github.com/rupadoppalapudi/Python_DeepLearning-2021Spring/blob/main/DL_ICP4/Documentation/output_8.png)
 
 ![](https://github.com/rupadoppalapudi/Python_DeepLearning-2021Spring/blob/main/DL_ICP4/Documentation/output_9.png)
 
